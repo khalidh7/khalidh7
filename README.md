@@ -15,11 +15,11 @@ I'm a software engineer interested in the intersection of **distributed systems*
 
 | Language | Usage |
 | :--- | ---: |
-| TypeScript | 32.40% |
-| Python | 14.50% |
-| HTML | 13.41% |
-| JavaScript | 12.35% |
-| Golang | 8.73% |
+| TypeScript | 30.65% |
+| Python | 18.11% |
+| HTML | 12.69% |
+| JavaScript | 11.69% |
+| Golang | 8.26% |
 | Other | 18.61% |
 
 <sub>By code size across selected public and private, non-fork repositories, excluding GLSL. Repository totals, not individual contribution counts. Snapshot: December 2026.</sub>
