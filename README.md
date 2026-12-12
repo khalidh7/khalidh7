@@ -13,26 +13,6 @@ I'm a software engineer interested in the intersection of **distributed systems*
 
 ### Languages on GitHub
 
-```mermaid
----
-config:
-  themeVariables:
-    pie1: "#b5be90"
-    pie2: "#e9e3bd"
-    pie3: "#91aaa0"
-    pie4: "#c6ad86"
-    pie5: "#b1a3be"
-    pie6: "#8e9da9"
-    pieSectionTextColor: "#101411"
-    pieStrokeColor: "#101411"
----
-pie
-    "GLSL" : 43.08
-    "C" : 21.23
-    "C++" : 20.81
-    "TypeScript" : 4.06
-    "Python" : 2.72
-    "Other" : 8.11
-```
+![Repository language usage excluding GLSL: C 37.29%, C++ 36.56%, TypeScript 7.13%, Python 4.78%, HTML 2.95%, Other 11.29%.](assets/languages.png)
 
-<sub>By code size across my public and private, non-fork repositories. Repository totals, not individual contribution counts. Snapshot: December 2026.</sub>
+<sub>By code size across my public and private, non-fork repositories, excluding GLSL. Repository totals, not individual contribution counts. Snapshot: December 2026.</sub>
