@@ -6,7 +6,7 @@ I'm a software engineer interested in the intersection of **distributed systems*
 
 | Area | Technologies |
 | :--- | :--- |
-| Programming languages | Go, Java, C, C++, Rust, Python |
+| Programming languages | Golang, Java, C, C++, Rust, Python |
 | Cloud & infrastructure | AWS, Kubernetes, Docker, Terraform, Helm, Spinnaker, Linux |
 | Distributed systems & networking | Distributed Systems, Microservices, Raft, CDN, DNS, mTLS |
 | Data & systems | PostgreSQL, Apache Iceberg, AWS Aurora, Trino, Apache Airflow |
